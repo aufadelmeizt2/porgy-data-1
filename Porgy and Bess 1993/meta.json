@@ -1,0 +1,21 @@
+{
+  "title": "Porgy and Bess (1993)",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Porgy and Bess 1993.mp4",
+  "segmentTime": 10,
+  "subtitles": [
+    {
+      "id": "en",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/en.vtt",
+      "sourceFile": "Porgy and Bess 1993.en.srt",
+      "cues": 1254,
+      "default": true
+    }
+  ],
+  "posterSource": "imdb:tt0053182",
+  "createdAt": "2026-12-28T02:21:15Z",
+  "imdbId": "tt0053182"
+}
